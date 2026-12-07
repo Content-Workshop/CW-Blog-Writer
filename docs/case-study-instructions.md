@@ -10,7 +10,7 @@
 ## Required intake before drafting
 
 1. **Client name**, exactly as the client writes it (check their site).
-2. **Studio:** Content Studio, AI Studio, Web Studio, Experiential Studio, or Small Business Studio. One per case study.
+2. **Studio:** Content Studio, AI Studio, Web Studio, Experiential Studio, or Small Business Studio. List every studio that did the work; most case studies have one (e.g., the IVIR JETS website was Web Studio and Content Studio).
 3. **Headline idea or angle**, if there is one. Otherwise draft 3 options.
 4. **The challenge:** what was broken, slow, missing, or at risk before the engagement, and why it mattered to the business.
 5. **Constraints:** deadline, number of stakeholders or SMEs, approvals, budget, scale (pages, assets, audiences).
@@ -90,7 +90,7 @@ Apply these from `docs/content-workshop-blog-writer-instructions.md` and the add
 ## Pre-delivery checklist
 
 - [ ] H1 is the client name exactly as the client writes it.
-- [ ] Studio tag and the studio named in the body match.
+- [ ] Studio tags and the studios named in the body match.
 - [ ] H2 headline states the outcome and passed the shortening pass.
 - [ ] Challenge says why it mattered to the business, with at least one specific constraint.
 - [ ] Solution counts deliverables.
